@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/firstFragment">
+
+    <fragment
+        android:id="@+id/firstFragment"
+        android:name="com.example.aboutme.FirstFragment"
+        android:label="@string/label_biography"
+        tools:layout="@layout/fragment_first">
+        <action
+            android:id="@+id/action_firstFragment_to_secondFragment"
+            app:destination="@id/secondFragment" />
+        <action
+            android:id="@+id/action_firstFragment_to_thirdFragment"
+            app:destination="@id/thirdFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/secondFragment"
+        android:name="com.example.aboutme.SecondFragment"
+        android:label="@string/label_hobbies"
+        tools:layout="@layout/fragment_second" >
+        <!-- Back handled automatically by NavController -->
+    </fragment>
+
+    <fragment
+        android:id="@+id/thirdFragment"
+        android:name="com.example.aboutme.ThirdFragment"
+        android:label="@string/label_contact"
+        tools:layout="@layout/fragment_third" >
+        <!-- Back handled automatically by NavController -->
+    </fragment>
+
+</navigation>
